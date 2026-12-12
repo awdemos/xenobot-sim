@@ -7,6 +7,12 @@ description = "Xenobot simulation engine for synthetic biology experiments"
 license = "MIT OR Apache-2.0"
 
 [dependencies]
+# NOTE: the OxiPhysics crates below are pinned to /tmp/oxiphysics, which is
+# ephemeral and currently absent — the repo does not build off this machine
+# ("no matching package named oxiphysics-core"). If the crates are restored,
+# vendor them under crates/ and switch to relative path deps; otherwise fetch
+# them from their upstream repository. See verus/README.md, which mirrors the
+# pure logic of src/evolution.rs so it can be verified independently.
 oxiphysics-core = { path = "/tmp/oxiphysics/crates/oxiphysics-core" }
 oxiphysics-softbody = { path = "/tmp/oxiphysics/crates/oxiphysics-softbody" }
 oxiphysics-geometry = { path = "/tmp/oxiphysics/crates/oxiphysics-geometry" }
