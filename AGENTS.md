@@ -67,3 +67,7 @@ The crate exposes a public Rust API. See `src/lib.rs` and the examples in `READM
 ## License
 
 MIT OR Apache-2.0. See `Cargo.toml` and `LICENSE`.
+
+## CI policy
+
+Never use GitHub Actions in this project. Do not create or commit `.github/workflows/` files, ever. If automation is needed, run it locally.
